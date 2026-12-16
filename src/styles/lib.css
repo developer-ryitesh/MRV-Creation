@@ -1,0 +1,48 @@
+@import 'swiper/css';
+@import "swiper/css/navigation";
+/* radio box */
+.radio {
+  position: relative;
+}
+
+input[type="radio"]:checked+.radio {
+  border-color: #2c6ecb;
+}
+
+input[type="radio"]:checked+.radio::after {
+  content: " ";
+  height: 11px;
+  width: 11px;
+  background: #2c6ecb;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+
+/* select */
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+/* Remove IE arrow */
+select::-ms-expand {
+  display: none;
+}
+
+.select-icon {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+ /* ----------------[React-Gallary]---------------- */
+
+ .image-gallery-thumbnail{
+  height: 70px !important;
+  width: 70px !important;
+ }

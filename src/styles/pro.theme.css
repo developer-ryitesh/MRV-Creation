@@ -1,0 +1,64 @@
+/*-------------------[collection]-------------*/
+[data-theme-collection-container]{
+  background: rgb(245, 245, 245);
+  padding: 12px;
+  margin-bottom: 12px;
+  margin-top: 12px;
+}
+[data-theme-collection-heading]{
+  text-transform: uppercase;
+  font-weight: 500;
+  font-size: 20px;
+}
+[data-theme-collection-button]{
+  border: none;
+  background: transparent;
+}
+/*-------------------[product-card]-------------*/
+[data-theme-product-card]{
+    background-color: rgb(245, 245, 245);
+    border: 0;
+    padding: 3px;
+}
+[data-theme-product-card-heading]{
+    font-size: 14px;
+}
+[data-theme-product-card-button]{
+  border-radius: 40px;
+}
+/* ----------------[navbar]------------- */
+[data-theme-navbar]{
+  background-color: black;
+  color: white;
+}
+[data-theme-navbar-dropdown]{
+  background-color: white !important;
+  color: black;
+}
+/* ----------------[footer]------------- */
+[data-theme-footer-container]{
+  background-color: rgb(245, 245, 245);
+}
+[data-theme-footer-heading]{
+   color: black;
+}
+[data-theme-footer-app-description]{
+  color: black;
+}
+[data-theme-footer-grid]{
+  
+}
+[data-theme-footer-link-heading]{
+    color: black;
+}
+[data-theme-footer-link]{
+  color: black;
+}
+
+[data-theme-footer-copyright-container]{
+  background: var(--color-primary);
+  border: none;
+}
+[data-theme-footer-copyright-text]{
+  color: var(--color-foreground);
+}

@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&family=Noto+Sans:wght@400;600;700&display=swap');
+@import "tailwindcss";
+@import "./ui.css";
+@import "./theme.css";
+@import "./lib.css";
+@import "./custom.css";
+@import "./animation.css";
+/* @import "./pro.theme.css"; */
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --primary: #4f46e5;     /* Indigo */
+  --foreground: #ffffff;  /* Slate-900 */
+  --dark: #0f172a;        /* Slate-950 */
+  --secondary: #6b7280;   /* Gray-500 */
+  --done: #16a34a;        /* Green-600 */
+  --error: #dc2626;       /* Red-600 */
+  --warn: #f59e0b;        /* Amber-500 */
+  --info: #0ea5e9;        /* Sky-500 */
+}
+
+
